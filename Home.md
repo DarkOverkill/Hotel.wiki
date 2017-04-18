@@ -6,6 +6,10 @@ db.users
 db.hollidays - info about unworked days
 
 db.events - info about type of event user take (dayoff/sick leave etc.)
-
+_______________________________________________________________________
 db.hollidays: {
-* year
+* year: number
+* months [{
+* * month: number
+* * hollidays: [Date, Date,...]
+* * totalWorkingDays} , {...}, {...}, ...]
