@@ -12,4 +12,27 @@ db.hollidays: {
 * months [{
 * * month: number
 * * hollidays: [Date, Date,...]
-* * totalWorkingDays} , {...}, {...}, ...]
+* * totalWorkingDays: number} , {...}, {...}, ...]
+}
+_______________________________________________________________________
+db.events: {
+* srartAt: Date
+* endAt: Date
+* user: string
+* type: string
+* comment: string
+* responses: [{user: string, status: string}, ...]
+* totalUnworkedDays: number
+}
+_______________________________________________________________________
+db.users: {
+* name: string
+* contact: Object
+* usedVacation: number
+* workedInfo: [{
+* * year: number
+* * months [{
+* * * month: number
+* * * actualWorkedDays: number} , {...}, {...}, ...]
+* events:[{db.Events.id, status}, {...}, {...}]
+}
